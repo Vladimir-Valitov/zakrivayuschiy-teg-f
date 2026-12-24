@@ -1,0 +1,67 @@
+# ========================================
+# Operating system files
+# ========================================
+
+# Windows
+Thumbs.db
+ehthumbs.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+.Trash-*
+.directory
+.fuse_hidden*
+
+# ========================================
+# Temporary and backup files
+# ========================================
+
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+
+# ========================================
+# Editor files
+# ========================================
+
+.history/
+.idea/
+.vscode/*
+
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# ========================================
+# Dependencies and caches
+# ========================================
+
+node_modules/
+.cache/
+.npm/
+.eslintcache
+.stylelintcache
+
+# ========================================
+# Logs
+# ========================================
+
+*.log
+logs/
+
+# ========================================
+# Local environment and secrets
+# ========================================
+
+.env
+.env.*
+
+!.env.example
