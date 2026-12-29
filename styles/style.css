@@ -206,10 +206,6 @@
   min-block-size: 38px;
 }
 
-.sparks {
-  opacity: 0;
-}
-
 .save-button {
   justify-self: center;
   max-inline-size: 100%;
