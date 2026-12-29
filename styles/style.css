@@ -61,6 +61,38 @@
   background-color: var(--paper);
 }
 
+.card__image--start {
+  filter: saturate(1.15);
+}
+
+.card__image--first-code {
+  filter: contrast(1.12);
+}
+
+.card__image--doubts {
+  filter: grayscale(0.45);
+}
+
+.card__image--perfection {
+  filter: hue-rotate(10deg);
+}
+
+.card__image--teamwork {
+  filter: brightness(1.08);
+}
+
+.card__image--new-approach {
+  filter: sepia(0.25);
+}
+
+.card__image--focus {
+  filter: blur(1px);
+}
+
+.card__image--next-level {
+  filter: saturate(1.2) brightness(1.08);
+}
+
 .card__title {
   padding: 4px 10px;
   font-size: 18px;
@@ -70,6 +102,7 @@
 
 .card__image-wrapper {
   position: relative;
+  overflow: hidden;
   border-block: 2px solid var(--ink);
 }
 
