@@ -145,7 +145,7 @@
 
 .card__icon-button {
   display: grid;
-  place-items: center;
+  place-content: center;
   inline-size: 39px;
   block-size: 38px;
   padding: 0;
